@@ -1,0 +1,231 @@
+{
+	"mcpServers": {
+		"dart": {
+			"autoApprove": [
+				"run_dart_analyze",
+				"run_dart_format"
+			],
+			"disabled": true,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "dart",
+			"args": [
+				"C:\\Users\\malkn\\OneDrive\\Documents\\Cline\\MCP\\dart-mcp-server\\bin\\dart_mcp_server.dart"
+			]
+		},
+		"github.com/NightTrek/Software-planning-mcp": {
+			"autoApprove": [
+				"start_planning",
+				"save_plan",
+				"remove_todo",
+				"get_todos",
+				"update_todo_status",
+				"add_todo"
+			],
+			"disabled": true,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"C:\\Users\\malkn\\OneDrive\\Documents\\Cline\\MCP\\Software-planning-mcp\\build\\index.js"
+			]
+		},
+		"github.com/modelcontextprotocol/servers/tree/main/src/memory": {
+			"autoApprove": [
+				"create_entities",
+				"create_relations",
+				"read_graph",
+				"search_nodes",
+				"delete_entities",
+				"add_observations",
+				"delete_observations",
+				"delete_relations",
+				"open_nodes"
+			],
+			"disabled": false,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@modelcontextprotocol/server-memory"
+			]
+		},
+		"github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking": {
+			"autoApprove": [
+				"sequentialthinking</tool name=\"thought\">Identified the pattern in filter_options.dart and other files. The errors are malformed string literals where closing quotes are missing and undefined identifiers are concatenated without operators. For example, 'ممتاز'90Plus; should be 'ممتاز (90%+)'; and 'إلغاء'led; should be 'ملغى';. These appear to be corrupted localizations where Arabic text got mixed with undefined variables.\", \"nextThoughtNeeded\": true, \"thoughtNumber\": 4, \"totalThoughts\": 10, \"isRevision\": false, \"needsMoreThoughts\": true</arguments>\n</use_mcp_tool>"
+			],
+			"disabled": false,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@modelcontextprotocol/server-sequential-thinking"
+			]
+		},
+		"github.com/modelcontextprotocol/servers/tree/main/src/filesystem": {
+			"autoApprove": [
+				"list_allowed_directories",
+				"list_directory",
+				"get_file_info",
+				"read_text_file"
+			],
+			"disabled": true,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@modelcontextprotocol/server-filesystem",
+				"c:\\FlutterProjects\\flutter_application_1"
+			]
+		},
+		"github.com/AgentDeskAI/browser-tools-mcp": {
+			"autoApprove": [
+				"getConsoleLogs",
+				"runDebuggerMode",
+				"takeScreenshot",
+				"getConsoleErrors",
+				"getNetworkErrors",
+				"getNetworkLogs",
+				"getSelectedElement",
+				"wipeLogs",
+				"runAccessibilityAudit",
+				"runPerformanceAudit",
+				"runSEOAudit",
+				"runNextJSAudit",
+				"runAuditMode",
+				"runBestPracticesAudit"
+			],
+			"disabled": false,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@agentdeskai/browser-tools-mcp@latest"
+			]
+		},
+		"github.com/zcaceres/fetch-mcp": {
+			"autoApprove": [
+				"fetch_html",
+				"fetch_txt",
+				"fetch_json",
+				"fetch_markdown"
+			],
+			"disabled": false,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"mcp-fetch-server"
+			],
+			"env": {
+				"DEFAULT_LIMIT": "50000"
+			}
+		},
+		"github.com/pashpashpash/mcp-taskmanager": {
+			"autoApprove": [
+				"plan",
+				"list_tools",
+				"request_planning",
+				"mark_task_done",
+				"approve_task_completion",
+				"get_next_task",
+				"mark_task_done",
+				"get_next_task",
+				"approve_request_completion",
+				"open_task_details",
+				"list_requests",
+				"add_tasks_to_request",
+				"update_task",
+				"delete_task"
+			],
+			"disabled": false,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"C:\\Users\\malkn\\OneDrive\\Documents\\Cline\\MCP\\mcp-taskmanager\\dist\\index.js"
+			]
+		},
+		"github.com/leancodepl/marionette_mcp": {
+			"autoApprove": [
+				"connect",
+				"get_widget_tree",
+				"tap",
+				"enter_text",
+				"scroll",
+				"screenshot",
+				"get_logs",
+				"health_check",
+				"disconnect"
+			],
+			"disabled": false,
+			"timeout": 60,
+			"type": "stdio",
+			"command": "dart",
+			"args": [
+				"pub",
+				"global",
+				"run",
+				"marionette_mcp"
+			]
+		},
+		"github.com/upstash/context7-mcp": {
+			"autoApprove": [
+				"resolve-library-id",
+				"query-docs"
+			],
+			"disabled": false,
+			"timeout": 120,
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@upstash/context7-mcp"
+			]
+		},
+		"github.com/executeautomation/mcp-playwright": {
+			"autoApprove": [
+				"fetch_html",
+				"take_screenshot",
+				"get_interactive_elements",
+				"tap",
+				"enter_text",
+				"scroll_to",
+				"call_custom_extension",
+				"playwright_resize"
+			],
+			"disabled": false,
+			"timeout": 120,
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@executeautomation/playwright-mcp-server"
+			]
+		},
+		"supabase-local": {
+			"disabled": false,
+			"timeout": 60,
+			"type": "streamableHttp",
+			"url": "http://127.0.0.1:54321/mcp?features=database%2Cdocs%2Cdevelopment%2Cdebugging",
+			"autoApprove": [
+				"search_docs",
+				"list_tables",
+				"list_extensions",
+				"list_migrations",
+				"apply_migration",
+				"execute_sql",
+				"get_logs",
+				"get_advisors",
+				"get_project_url",
+				"get_publishable_keys",
+				"generate_typescript_types"
+			]
+		}
+	}
+}

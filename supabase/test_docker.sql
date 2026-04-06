@@ -1,0 +1,8 @@
+CREATE OR REPLACE FUNCTION public.test_simple()
+RETURNS TEXT
+LANGUAGE plpgsql
+AS $$
+BEGIN
+  RETURN 'test';
+END;
+$$
